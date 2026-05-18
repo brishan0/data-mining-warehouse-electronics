@@ -1,0 +1,251 @@
+LOG_ID,EVENT_DATE,CITY,STORE_ADDRESS,PRODUCT_TITLE,UNITS_SOLD,PRICE_PER_UNIT,CASHIER_ID,CUSTOMER_AGE,PAYMENT_METHOD
+POS_LOG_2000,2026-03-10,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,QTY_ERR,45009.4,EMP_109,17,Fonepay
+POS_LOG_2001,2026-01-25,Bhaktapur,Suryabinayak Mega Tech,Ultrabook,2,150623.48,EMP_104,48,Cash
+POS_LOG_2002,2026-01-05,Bhaktapur,Suryabinayak Mega Tech,Gaming Laptop,7,19717.19,EMP_103,75,Cash
+POS_LOG_2003,2026-01-09,Bhaktapur,Suryabinayak Mega Tech,Bluetooth Speaker,9,50465.63,EMP_104,64,Cash
+POS_LOG_2004,2026-03-01,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,8,27478.53,EMP_112,25,Card
+POS_LOG_2005,2026-04-18,Lalitpur,Jawalakhel Smart Center,OLED Display,7,173523.6,EMP_112,17,Card
+POS_LOG_2006,2026-01-30,Pokhara,Prithvi Chowk Appliances,OLED Display,5,169014.99,EMP_110,35,Cash
+POS_LOG_2007,2026-03-31,Bhaktapur,Suryabinayak Mega Tech,Mid-Range Phone,2,34116.08,EMP_114,47,Cash
+POS_LOG_2008,2026-02-21,Pokhara,Prithvi Chowk Appliances,Noise Cancelling Headphones,1,65529.53,EMP_102,55,Fonepay
+POS_LOG_2009,2026-03-23,Bhaktapur,Suryabinayak Mega Tech,OLED Display,2,175360.57,EMP_110,71,Fonepay
+POS_LOG_2010,2026-01-22,Pokhara,Prithvi Chowk Appliances,Mid-Range Phone,4,109019.28,EMP_101,25,Card
+POS_LOG_2011,2026-04-01,Lalitpur,Jawalakhel Smart Center,Noise Cancelling Headphones,1,90512.56,EMP_103,47,Cash
+POS_LOG_2012,2026-01-16,Kathmandu,Durbar Marg Apple Store,Home Refrigerator,7,52884.67,EMP_102,54,Cash
+POS_LOG_2013,2026-02-16,Pokhara,Prithvi Chowk Appliances,4K Smart TV,1,154486.71,EMP_107,34,Cash
+POS_LOG_2014,2026-03-13,Kathmandu,Durbar Marg Apple Store,Noise Cancelling Headphones,4,140243.99,EMP_107,77,Cash
+POS_LOG_2015,2026-02-27,Pokhara,Prithvi Chowk Appliances,OLED Display,3,31435.13,EMP_109,61,Cash
+POS_LOG_2016,2026-03-04,Kathmandu,Durbar Marg Apple Store,Noise Cancelling Headphones,5,155038.02,EMP_105,71,Cash
+POS_LOG_2017,2026-02-15,Biratnagar,Main Road Digital Hub,Ultrabook,3,177196.09,EMP_104,28,Card
+POS_LOG_2018,2026-01-17,Lalitpur,Jawalakhel Smart Center,4K Smart TV,6,42293.32,EMP_107,23,Fonepay
+POS_LOG_2019,2026-03-18,Lalitpur,Patan Electronics Square,OLED Display,9,103481.3,EMP_102,20,Fonepay
+POS_LOG_2020,2026-01-23,Kathmandu,MahaBouddha Gadget Hub,Ultrabook,8,40647.72,EMP_111,60,Fonepay
+POS_LOG_2021,2026-04-10,Kathmandu,Durbar Marg Apple Store,4K Smart TV,8,152837.06,EMP_105,76,Cash
+POS_LOG_2022,2026-01-30,Pokhara,Lakeside Tech Zone,Microwave Oven,3,56479.4,EMP_114,39,Fonepay
+POS_LOG_2023,2026-01-14,Lalitpur,Jawalakhel Smart Center,Mid-Range Phone,3,-85867.03,EMP_110,36,Card
+POS_LOG_2024,2026-03-24,Kathmandu,Durbar Marg Apple Store,Gaming Laptop,7,124973.93,EMP_114,65,Card
+POS_LOG_2025,2026-01-19,Bhaktapur,Suryabinayak Mega Tech,Home Refrigerator,6,33144.46,EMP_109,42,Cash
+POS_LOG_2026,2026-03-12,Biratnagar,Main Road Digital Hub,Ultrabook,5,144572.84,EMP_114,77,Fonepay
+POS_LOG_2027,2026-04-29,Lalitpur,Patan Electronics Square,Noise Cancelling Headphones,,73686.37,EMP_109,33,Card
+POS_LOG_2028,2026-01-14,Bhaktapur,Suryabinayak Mega Tech,Microwave Oven,6,126621.83,EMP_108,52,Cash
+POS_LOG_2029,2026-02-05,Kathmandu,New Road Electronics,Mid-Range Phone,6,131749.93,EMP_108,44,Cash
+POS_LOG_2030,2026-02-02,Lalitpur,Jawalakhel Smart Center,Flagship Smartphone,9,177665.95,EMP_108,66,Cash
+POS_LOG_2031,2026-03-16,Pokhara,Lakeside Tech Zone,Home Refrigerator,6,127931.37,EMP_105,73,Fonepay
+POS_LOG_2032,2026-02-10,Kathmandu,New Road Electronics,4K Smart TV,2,95599.54,EMP_104,22,Card
+POS_LOG_2033,2026-04-20,Biratnagar,Main Road Digital Hub,Microwave Oven,1,67615.24,EMP_106,55,Khalti
+POS_LOG_2034,2026-02-24,Biratnagar,Main Road Digital Hub,4K Smart TV,6,125656.37,EMP_113,76,Fonepay
+POS_LOG_2035,2026-01-30,Pokhara,Prithvi Chowk Appliances,Noise Cancelling Headphones,QTY_ERR,171521.25,EMP_112,49,Cash
+POS_LOG_2036,2026-04-20,Biratnagar,Main Road Digital Hub,Mid-Range Phone,6,112905.8,EMP_102,35,Cash
+POS_LOG_2037,2026-01-20,Lalitpur,Jawalakhel Smart Center,Gaming Laptop,9,157419.6,EMP_105,58,Cash
+POS_LOG_2038,2026-03-14,Kathmandu,Durbar Marg Apple Store,Mid-Range Phone,4,147594.39,EMP_113,23,Fonepay
+POS_LOG_2039,2026-03-22,Pokhara,Prithvi Chowk Appliances,Flagship Smartphone,4,109558.28,EMP_102,79,Cash
+POS_LOG_2040,2026-03-28,Kathmandu,New Road Electronics,Flagship Smartphone,,81756.26,EMP_108,68,Fonepay
+POS_LOG_2041,2026-02-16,Lalitpur,Patan Electronics Square,Ultrabook,7,88873.81,EMP_109,33,Card
+POS_LOG_2042,2026-04-03,Kathmandu,MahaBouddha Gadget Hub,Noise Cancelling Headphones,3,63956.76,EMP_106,35,Fonepay
+POS_LOG_2043,2026-01-20,Biratnagar,Main Road Digital Hub,Home Refrigerator,7,12640.79,EMP_109,43,Fonepay
+POS_LOG_2044,2026-02-24,Bhaktapur,Suryabinayak Mega Tech,Ultrabook,6,44979.58,EMP_107,42,Cash
+POS_LOG_2045,2026-03-17,Kathmandu,Durbar Marg Apple Store,4K Smart TV,9,19267.14,EMP_113,48,Fonepay
+POS_LOG_2046,2026-04-15,Biratnagar,Main Road Digital Hub,Microwave Oven,,85959.02,EMP_101,52,Cash
+POS_LOG_2047,2026-01-25,Lalitpur,Jawalakhel Smart Center,OLED Display,8,65538.62,EMP_102,31,Cash
+POS_LOG_2048,2026-01-06,Pokhara,Lakeside Tech Zone,Noise Cancelling Headphones,4,100077.59,EMP_110,41,Cash
+POS_LOG_2049,2026-04-16,Bhaktapur,Suryabinayak Mega Tech,Flagship Smartphone,9,131920.09,EMP_101,71,Cash
+POS_LOG_2050,2026-04-23,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,2,143767.32,EMP_103,54,Fonepay
+POS_LOG_2051,2026-02-17,Pokhara,Prithvi Chowk Appliances,Ultrabook,3,164663.59,EMP_113,70,Fonepay
+POS_LOG_2052,2026-03-02,Kathmandu,MahaBouddha Gadget Hub,Bluetooth Speaker,2,133294.78,EMP_106,63,Cash
+POS_LOG_2053,2026-03-03,Biratnagar,Main Road Digital Hub,Bluetooth Speaker,8,110324.69,EMP_108,57,Card
+POS_LOG_2054,2026-04-07,Kathmandu,New Road Electronics,Bluetooth Speaker,2,154517.39,EMP_110,53,Card
+POS_LOG_2055,2026-02-18,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,6,82928.42,EMP_114,68,Card
+POS_LOG_2056,2026-01-09,Biratnagar,Main Road Digital Hub,Ultrabook,9,21670.76,EMP_108,51,Cash
+POS_LOG_2057,2026-01-17,Kathmandu,MahaBouddha Gadget Hub,Noise Cancelling Headphones,9,50173.35,EMP_108,35,Cash
+POS_LOG_2058,2026-02-08,Lalitpur,Jawalakhel Smart Center,Gaming Laptop,1,27902.89,EMP_107,55,Cash
+POS_LOG_2059,2026-03-05,Bhaktapur,Suryabinayak Mega Tech,Home Refrigerator,3,62905.64,EMP_111,33,Fonepay
+POS_LOG_2060,2026-02-15,Biratnagar,Main Road Digital Hub,4K Smart TV,9,48525.0,EMP_113,15,Cash
+POS_LOG_2061,2026-01-19,Pokhara,Prithvi Chowk Appliances,Microwave Oven,1,67868.88,EMP_112,75,Fonepay
+POS_LOG_2062,2026-01-12,Biratnagar,Main Road Digital Hub,4K Smart TV,5,98364.59,EMP_113,47,Card
+POS_LOG_2063,2026-04-13,Pokhara,Prithvi Chowk Appliances,Home Refrigerator,8,107437.01,EMP_112,22,Card
+POS_LOG_2064,2026-02-15,Pokhara,Prithvi Chowk Appliances,Ultrabook,4,14990.2,EMP_107,44,Cash
+POS_LOG_2065,2026-03-28,Biratnagar,Main Road Digital Hub,4K Smart TV,4,117000.52,EMP_101,61,Card
+POS_LOG_2066,2026-01-18,Bhaktapur,Suryabinayak Mega Tech,Flagship Smartphone,5,60327.32,EMP_102,47,Fonepay
+POS_LOG_2067,2026-03-23,Lalitpur,Jawalakhel Smart Center,Home Refrigerator,4,-173895.77,EMP_105,33,Fonepay
+POS_LOG_2068,2026-02-09,Biratnagar,Main Road Digital Hub,Mid-Range Phone,2,175292.11,EMP_104,29,Fonepay
+POS_LOG_2069,2026-01-02,Kathmandu,MahaBouddha Gadget Hub,OLED Display,8,90548.15,EMP_113,65,Fonepay
+POS_LOG_2070,2026-01-10,Pokhara,Prithvi Chowk Appliances,Noise Cancelling Headphones,4,28225.06,EMP_114,65,Card
+POS_LOG_2071,2026-02-08,Bhaktapur,Suryabinayak Mega Tech,Gaming Laptop,2,122850.68,EMP_112,17,Fonepay
+POS_LOG_2072,2026-01-27,Biratnagar,Main Road Digital Hub,Mid-Range Phone,1,32328.67,EMP_105,16,Fonepay
+POS_LOG_2073,2026-01-03,Biratnagar,Main Road Digital Hub,Gaming Laptop,6,120785.66,EMP_114,54,Card
+POS_LOG_2074,2026-02-10,Pokhara,Lakeside Tech Zone,OLED Display,2,150403.51,EMP_114,26,Cash
+POS_LOG_2075,2026-03-06,Lalitpur,Patan Electronics Square,Bluetooth Speaker,QTY_ERR,125667.18,EMP_107,59,Cash
+POS_LOG_2076,2026-04-11,Bhaktapur,Suryabinayak Mega Tech,4K Smart TV,3,149696.8,EMP_105,76,Fonepay
+POS_LOG_2077,2026-04-05,Lalitpur,Patan Electronics Square,Microwave Oven,9,120122.93,EMP_109,37,Card
+POS_LOG_2078,2026-02-07,Bhaktapur,Suryabinayak Mega Tech,Flagship Smartphone,6,156626.77,EMP_112,35,Fonepay
+POS_LOG_2079,2026-01-18,Biratnagar,Main Road Digital Hub,Bluetooth Speaker,9,55519.98,EMP_104,59,Cash
+POS_LOG_2080,2026-02-22,Lalitpur,Patan Electronics Square,Ultrabook,2,62230.8,EMP_106,44,Fonepay
+POS_LOG_2081,2026-04-08,Lalitpur,Jawalakhel Smart Center,Mid-Range Phone,6,158630.95,EMP_103,42,Fonepay
+POS_LOG_2082,2026-02-10,Bhaktapur,Suryabinayak Mega Tech,Mid-Range Phone,1,-100285.59,EMP_107,62,Cash
+POS_LOG_2083,2026-02-26,Biratnagar,Main Road Digital Hub,Bluetooth Speaker,1,74330.22,EMP_106,47,Fonepay
+POS_LOG_2084,2026-02-03,Biratnagar,Main Road Digital Hub,Gaming Laptop,9,100495.21,EMP_108,42,Fonepay
+POS_LOG_2085,2026-03-09,Pokhara,Prithvi Chowk Appliances,4K Smart TV,6,110603.5,EMP_105,70,Fonepay
+POS_LOG_2086,2026-02-16,Pokhara,Prithvi Chowk Appliances,OLED Display,2,71462.51,EMP_104,33,Cash
+POS_LOG_2087,2026-03-01,Biratnagar,Main Road Digital Hub,Home Refrigerator,2,9487.36,EMP_102,49,Cash
+POS_LOG_2088,2026-04-05,Biratnagar,Main Road Digital Hub,Flagship Smartphone,5,106530.16,EMP_111,25,Cash
+POS_LOG_2089,2026-02-07,Biratnagar,Main Road Digital Hub,OLED Display,7,130671.54,EMP_105,22,Cash
+POS_LOG_2090,2026-04-26,Biratnagar,Main Road Digital Hub,Bluetooth Speaker,5,6323.5,EMP_108,79,Cash
+POS_LOG_2091,2026-04-23,Bhaktapur,Suryabinayak Mega Tech,OLED Display,9,71513.04,EMP_113,64,Fonepay
+POS_LOG_2092,2026-04-30,Lalitpur,Patan Electronics Square,Bluetooth Speaker,6,34108.03,EMP_108,73,Fonepay
+POS_LOG_2093,2026-02-14,Biratnagar,Main Road Digital Hub,Microwave Oven,5,58775.74,EMP_104,40,Cash
+POS_LOG_2094,2026-04-28,Kathmandu,New Road Electronics,Noise Cancelling Headphones,3,20684.61,EMP_111,78,Fonepay
+POS_LOG_2095,2026-02-20,Pokhara,Lakeside Tech Zone,Gaming Laptop,2,77371.09,EMP_102,20,Fonepay
+POS_LOG_2096,2026-01-15,Kathmandu,Durbar Marg Apple Store,OLED Display,7,36751.71,EMP_105,44,Cash
+POS_LOG_2097,2026-02-06,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,7,143846.27,EMP_110,49,Card
+POS_LOG_2098,2026-03-09,Kathmandu,New Road Electronics,Bluetooth Speaker,8,89620.49,EMP_102,43,Cash
+POS_LOG_2099,2026-02-16,Kathmandu,MahaBouddha Gadget Hub,Bluetooth Speaker,1,97137.36,EMP_114,31,Cash
+POS_LOG_2100,2026-04-22,Lalitpur,Patan Electronics Square,Flagship Smartphone,7,95155.65,EMP_106,51,Fonepay
+POS_LOG_2101,2026-01-13,Pokhara,Prithvi Chowk Appliances,Microwave Oven,9,35585.35,EMP_102,67,Card
+POS_LOG_2102,2026-02-20,Pokhara,Lakeside Tech Zone,Flagship Smartphone,8,102411.49,EMP_103,56,Card
+POS_LOG_2103,2026-04-19,Kathmandu,Durbar Marg Apple Store,Gaming Laptop,4,148957.51,EMP_103,60,Fonepay
+POS_LOG_2104,2026-01-21,Bhaktapur,Suryabinayak Mega Tech,Ultrabook,9,114175.38,EMP_112,25,Fonepay
+POS_LOG_2105,2026-04-25,Bhaktapur,Suryabinayak Mega Tech,Mid-Range Phone,2,46166.23,EMP_101,77,Cash
+POS_LOG_2106,2026-04-09,Biratnagar,Main Road Digital Hub,Ultrabook,1,-21750.05,EMP_113,25,Cash
+POS_LOG_2107,2026-01-17,Lalitpur,Jawalakhel Smart Center,Ultrabook,3,100672.05,EMP_103,38,Fonepay
+POS_LOG_2108,2026-02-06,Lalitpur,Jawalakhel Smart Center,OLED Display,9,177862.47,EMP_107,22,Cash
+POS_LOG_2109,2026-01-17,Biratnagar,Main Road Digital Hub,Microwave Oven,5,82475.47,EMP_105,50,Card
+POS_LOG_2110,2026-03-05,Lalitpur,Patan Electronics Square,Noise Cancelling Headphones,9,178469.8,EMP_111,25,Cash
+POS_LOG_2111,2026-02-16,Biratnagar,Main Road Digital Hub,Mid-Range Phone,3,64014.75,EMP_112,35,Fonepay
+POS_LOG_2112,2026-04-13,Biratnagar,Main Road Digital Hub,OLED Display,4,161483.4,EMP_112,19,Fonepay
+POS_LOG_2113,2026-01-20,Pokhara,Prithvi Chowk Appliances,Microwave Oven,8,65123.08,EMP_109,60,Cash
+POS_LOG_2114,2026-03-11,Lalitpur,Patan Electronics Square,Noise Cancelling Headphones,1,122180.46,EMP_101,33,Fonepay
+POS_LOG_2115,2026-04-18,Kathmandu,Durbar Marg Apple Store,Gaming Laptop,5,108742.1,EMP_112,66,Card
+POS_LOG_2116,2026-02-24,Lalitpur,Jawalakhel Smart Center,Microwave Oven,3,14159.3,EMP_110,47,Fonepay
+POS_LOG_2117,2026-01-23,Kathmandu,Durbar Marg Apple Store,Ultrabook,6,132863.84,EMP_111,78,Fonepay
+POS_LOG_2118,2026-04-24,Lalitpur,Jawalakhel Smart Center,Microwave Oven,8,20534.29,EMP_101,65,Card
+POS_LOG_2119,2026-04-01,Lalitpur,Jawalakhel Smart Center,Mid-Range Phone,9,76658.62,EMP_102,65,Fonepay
+POS_LOG_2120,2026-04-21,Bhaktapur,Suryabinayak Mega Tech,Flagship Smartphone,7,65825.02,EMP_104,21,Khalti
+POS_LOG_2121,2026-02-17,Kathmandu,Durbar Marg Apple Store,4K Smart TV,4,71942.1,EMP_109,59,Fonepay
+POS_LOG_2122,2026-04-23,Lalitpur,Patan Electronics Square,4K Smart TV,3,178684.61,EMP_101,33,Cash
+POS_LOG_2123,2026-03-08,Bhaktapur,Suryabinayak Mega Tech,Flagship Smartphone,1,96167.65,EMP_111,27,Khalti
+POS_LOG_2124,2026-03-02,Kathmandu,MahaBouddha Gadget Hub,Bluetooth Speaker,2,156320.08,EMP_107,36,Fonepay
+POS_LOG_2125,2026-02-12,Biratnagar,Main Road Digital Hub,Mid-Range Phone,6,16044.08,EMP_103,68,Fonepay
+POS_LOG_2126,2026-03-05,Pokhara,Prithvi Chowk Appliances,Home Refrigerator,7,68023.87,EMP_114,35,Cash
+POS_LOG_2127,2026-03-07,Bhaktapur,Suryabinayak Mega Tech,Flagship Smartphone,9,58466.75,EMP_109,38,Fonepay
+POS_LOG_2128,2026-01-30,Lalitpur,Patan Electronics Square,Noise Cancelling Headphones,7,157833.92,EMP_109,61,Khalti
+POS_LOG_2129,2026-04-24,Lalitpur,Jawalakhel Smart Center,Ultrabook,6,178627.65,EMP_108,40,Card
+POS_LOG_2130,2026-03-12,Kathmandu,New Road Electronics,Mid-Range Phone,1,148053.7,EMP_114,21,Cash
+POS_LOG_2131,2026-02-05,Biratnagar,Main Road Digital Hub,OLED Display,8,131248.86,EMP_109,51,Fonepay
+POS_LOG_2132,2026-02-06,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,7,19160.87,EMP_113,22,Fonepay
+POS_LOG_2133,2026-03-14,Bhaktapur,Suryabinayak Mega Tech,Ultrabook,2,44132.53,EMP_101,50,Fonepay
+POS_LOG_2134,2026-03-04,Lalitpur,Patan Electronics Square,Microwave Oven,2,148934.1,EMP_108,37,Fonepay
+POS_LOG_2135,2026-02-15,Biratnagar,Main Road Digital Hub,OLED Display,6,111114.92,EMP_114,18,Fonepay
+POS_LOG_2136,2026-04-12,Pokhara,Prithvi Chowk Appliances,4K Smart TV,6,60568.0,EMP_111,17,Fonepay
+POS_LOG_2137,2026-03-18,Bhaktapur,Suryabinayak Mega Tech,Microwave Oven,6,69318.52,EMP_113,48,Cash
+POS_LOG_2138,2026-03-24,Pokhara,Lakeside Tech Zone,Ultrabook,2,45696.49,EMP_111,30,Fonepay
+POS_LOG_2139,2026-01-17,Lalitpur,Patan Electronics Square,OLED Display,4,23491.32,EMP_107,48,Fonepay
+POS_LOG_2140,2026-01-16,Pokhara,Lakeside Tech Zone,4K Smart TV,2,31604.35,EMP_106,74,Cash
+POS_LOG_2141,2026-03-31,Lalitpur,Patan Electronics Square,OLED Display,3,42057.19,EMP_113,70,Cash
+POS_LOG_2142,2026-02-03,Kathmandu,New Road Electronics,Home Refrigerator,2,126631.17,EMP_107,22,Cash
+POS_LOG_2143,2026-04-30,Pokhara,Prithvi Chowk Appliances,Ultrabook,3,18060.22,EMP_114,69,Card
+POS_LOG_2144,2026-04-03,Lalitpur,Patan Electronics Square,Microwave Oven,3,126033.16,EMP_107,67,Card
+POS_LOG_2145,2026-01-17,Pokhara,Prithvi Chowk Appliances,OLED Display,4,147444.8,EMP_109,44,Khalti
+POS_LOG_2146,2026-01-21,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,4,119751.64,EMP_103,67,Fonepay
+POS_LOG_2147,2026-01-25,Kathmandu,Durbar Marg Apple Store,Bluetooth Speaker,2,160155.74,EMP_106,45,Card
+POS_LOG_2148,2026-01-23,Pokhara,Prithvi Chowk Appliances,Ultrabook,3,77472.71,EMP_114,24,Card
+POS_LOG_2149,2026-02-23,Pokhara,Prithvi Chowk Appliances,OLED Display,5,173668.9,EMP_104,34,Fonepay
+POS_LOG_2150,2026-01-14,Lalitpur,Patan Electronics Square,4K Smart TV,,138050.72,EMP_102,42,Cash
+POS_LOG_2151,2026-02-22,Biratnagar,Main Road Digital Hub,Mid-Range Phone,7,61612.57,EMP_108,36,Fonepay
+POS_LOG_2152,2026-01-04,Kathmandu,MahaBouddha Gadget Hub,OLED Display,5,16307.92,EMP_113,73,Fonepay
+POS_LOG_2153,2026-03-23,Pokhara,Lakeside Tech Zone,4K Smart TV,1,100892.91,EMP_112,45,Cash
+POS_LOG_2154,2026-03-23,Lalitpur,Jawalakhel Smart Center,Flagship Smartphone,4,31116.61,EMP_108,63,Cash
+POS_LOG_2155,2026-04-05,Bhaktapur,Suryabinayak Mega Tech,OLED Display,2,134037.49,EMP_101,40,Fonepay
+POS_LOG_2156,2026-03-27,Bhaktapur,Suryabinayak Mega Tech,Microwave Oven,9,155423.92,EMP_106,64,Fonepay
+POS_LOG_2157,2026-01-06,Pokhara,Lakeside Tech Zone,Bluetooth Speaker,1,142708.09,EMP_105,58,Fonepay
+POS_LOG_2158,2026-01-29,Pokhara,Lakeside Tech Zone,Noise Cancelling Headphones,1,18372.95,EMP_112,25,Card
+POS_LOG_2159,2026-04-17,Pokhara,Lakeside Tech Zone,Home Refrigerator,QTY_ERR,85758.56,EMP_103,23,Card
+POS_LOG_2160,2026-02-13,Lalitpur,Jawalakhel Smart Center,OLED Display,2,83771.78,EMP_104,29,Card
+POS_LOG_2161,2026-03-24,Kathmandu,New Road Electronics,4K Smart TV,1,95721.4,EMP_101,70,Khalti
+POS_LOG_2162,2026-02-06,Lalitpur,Jawalakhel Smart Center,Microwave Oven,1,13370.39,EMP_101,72,Cash
+POS_LOG_2163,2026-01-29,Lalitpur,Jawalakhel Smart Center,Flagship Smartphone,7,17614.76,EMP_101,74,Fonepay
+POS_LOG_2164,2026-04-30,Lalitpur,Jawalakhel Smart Center,Flagship Smartphone,QTY_ERR,72829.17,EMP_107,24,Cash
+POS_LOG_2165,2026-03-26,Biratnagar,Main Road Digital Hub,OLED Display,4,140564.37,EMP_105,27,Cash
+POS_LOG_2166,2026-01-24,Biratnagar,Main Road Digital Hub,Bluetooth Speaker,3,22219.24,EMP_112,25,Khalti
+POS_LOG_2167,2026-02-16,Bhaktapur,Suryabinayak Mega Tech,Ultrabook,8,8665.37,EMP_109,35,Fonepay
+POS_LOG_2168,2026-03-24,Bhaktapur,Suryabinayak Mega Tech,Microwave Oven,1,139614.05,EMP_112,51,Cash
+POS_LOG_2169,2026-04-11,Kathmandu,Durbar Marg Apple Store,Home Refrigerator,2,6824.85,EMP_106,62,Cash
+POS_LOG_2170,2026-02-10,Lalitpur,Patan Electronics Square,4K Smart TV,4,117683.24,EMP_103,61,Cash
+POS_LOG_2171,2026-03-19,Kathmandu,MahaBouddha Gadget Hub,Gaming Laptop,2,26915.87,EMP_103,27,Fonepay
+POS_LOG_2172,2026-01-13,Biratnagar,Main Road Digital Hub,Ultrabook,2,106923.97,EMP_104,45,Fonepay
+POS_LOG_2173,2026-01-09,Biratnagar,Main Road Digital Hub,OLED Display,2,64196.81,EMP_109,52,Fonepay
+POS_LOG_2174,2026-02-25,Lalitpur,Jawalakhel Smart Center,OLED Display,7,70798.76,EMP_106,59,Cash
+POS_LOG_2175,2026-01-09,Pokhara,Prithvi Chowk Appliances,Microwave Oven,9,52913.48,EMP_108,22,Fonepay
+POS_LOG_2176,2026-01-18,Bhaktapur,Suryabinayak Mega Tech,Gaming Laptop,3,118016.89,EMP_103,42,Khalti
+POS_LOG_2177,2026-02-13,Bhaktapur,Suryabinayak Mega Tech,Ultrabook,7,50225.53,EMP_105,42,Fonepay
+POS_LOG_2178,2026-02-23,Bhaktapur,Suryabinayak Mega Tech,OLED Display,5,85594.41,EMP_101,35,Cash
+POS_LOG_2179,2026-04-09,Kathmandu,Durbar Marg Apple Store,Home Refrigerator,8,36604.05,EMP_113,71,Card
+POS_LOG_2180,2026-02-23,Pokhara,Prithvi Chowk Appliances,Ultrabook,6,52132.98,EMP_110,67,Cash
+POS_LOG_2181,2026-02-22,Pokhara,Prithvi Chowk Appliances,Bluetooth Speaker,2,124927.15,EMP_110,60,Cash
+POS_LOG_2182,2026-04-12,Biratnagar,Main Road Digital Hub,Gaming Laptop,2,93524.22,EMP_108,16,Cash
+POS_LOG_2183,2026-04-10,Kathmandu,MahaBouddha Gadget Hub,Gaming Laptop,6,108310.85,EMP_114,24,Cash
+POS_LOG_2184,2026-01-03,Lalitpur,Patan Electronics Square,Bluetooth Speaker,6,125554.93,EMP_106,31,Card
+POS_LOG_2185,2026-04-26,Pokhara,Prithvi Chowk Appliances,OLED Display,9,33012.54,EMP_108,43,Fonepay
+POS_LOG_2186,2026-04-10,Kathmandu,New Road Electronics,OLED Display,8,132130.8,EMP_110,74,Cash
+POS_LOG_2187,2026-03-06,Biratnagar,Main Road Digital Hub,Bluetooth Speaker,8,158967.89,EMP_104,42,Cash
+POS_LOG_2188,2026-03-22,Pokhara,Lakeside Tech Zone,Microwave Oven,9,133287.48,EMP_108,72,Card
+POS_LOG_2189,2026-04-28,Bhaktapur,Suryabinayak Mega Tech,OLED Display,2,142163.56,EMP_105,56,Fonepay
+POS_LOG_2190,2026-04-04,Biratnagar,Main Road Digital Hub,Gaming Laptop,6,151993.7,EMP_109,48,Cash
+POS_LOG_2191,2026-01-07,Kathmandu,MahaBouddha Gadget Hub,Microwave Oven,9,69389.63,EMP_105,39,Fonepay
+POS_LOG_2192,2026-02-27,Lalitpur,Patan Electronics Square,OLED Display,3,87305.83,EMP_107,71,Cash
+POS_LOG_2193,2026-01-16,Bhaktapur,Suryabinayak Mega Tech,Flagship Smartphone,4,117588.91,EMP_111,21,Card
+POS_LOG_2194,2026-02-20,Biratnagar,Main Road Digital Hub,OLED Display,6,73517.0,EMP_109,46,Card
+POS_LOG_2195,2026-04-07,Lalitpur,Patan Electronics Square,OLED Display,8,10087.49,EMP_107,59,Cash
+POS_LOG_2196,2026-01-04,Lalitpur,Jawalakhel Smart Center,Gaming Laptop,9,75407.25,EMP_108,43,Cash
+POS_LOG_2197,2026-04-08,Bhaktapur,Suryabinayak Mega Tech,Microwave Oven,3,106497.16,EMP_102,42,Fonepay
+POS_LOG_2198,2026-03-28,Lalitpur,Jawalakhel Smart Center,Flagship Smartphone,4,90154.59,EMP_112,18,Khalti
+POS_LOG_2199,2026-01-09,Lalitpur,Patan Electronics Square,Bluetooth Speaker,3,149383.65,EMP_107,19,Fonepay
+POS_LOG_2200,2026-03-25,Lalitpur,Jawalakhel Smart Center,Flagship Smartphone,3,63491.71,EMP_102,29,Fonepay
+POS_LOG_2201,2026-01-22,Pokhara,Prithvi Chowk Appliances,OLED Display,6,149397.87,EMP_109,31,Cash
+POS_LOG_2202,2026-04-18,Pokhara,Lakeside Tech Zone,OLED Display,4,133713.48,EMP_107,71,Fonepay
+POS_LOG_2203,2026-01-10,Bhaktapur,Suryabinayak Mega Tech,Gaming Laptop,4,145239.21,EMP_111,59,Cash
+POS_LOG_2204,2026-03-18,Biratnagar,Main Road Digital Hub,Bluetooth Speaker,9,117448.91,EMP_105,42,Fonepay
+POS_LOG_2205,2026-03-06,Pokhara,Prithvi Chowk Appliances,Noise Cancelling Headphones,4,36194.18,EMP_101,61,Card
+POS_LOG_2206,2026-03-29,Lalitpur,Jawalakhel Smart Center,4K Smart TV,7,107859.64,EMP_106,74,Fonepay
+POS_LOG_2207,2026-01-31,Pokhara,Lakeside Tech Zone,Microwave Oven,2,127544.09,EMP_109,60,Cash
+POS_LOG_2208,2026-04-23,Kathmandu,Durbar Marg Apple Store,OLED Display,6,95663.78,EMP_102,19,Fonepay
+POS_LOG_2209,2026-04-15,Lalitpur,Patan Electronics Square,Gaming Laptop,5,154227.4,EMP_111,68,Fonepay
+POS_LOG_2210,2026-02-07,Biratnagar,Main Road Digital Hub,Gaming Laptop,5,37567.75,EMP_111,29,Cash
+POS_LOG_2211,2026-01-21,Lalitpur,Jawalakhel Smart Center,Home Refrigerator,5,115454.86,EMP_114,20,Cash
+POS_LOG_2212,2026-03-27,Kathmandu,MahaBouddha Gadget Hub,Gaming Laptop,7,81448.87,EMP_114,60,Fonepay
+POS_LOG_2213,2026-04-04,Kathmandu,MahaBouddha Gadget Hub,Microwave Oven,6,44414.15,EMP_103,20,Fonepay
+POS_LOG_2214,2026-02-13,Biratnagar,Main Road Digital Hub,4K Smart TV,9,119967.15,EMP_113,47,Cash
+POS_LOG_2215,2026-03-16,Pokhara,Prithvi Chowk Appliances,Microwave Oven,8,54382.74,EMP_113,64,Card
+POS_LOG_2216,2026-01-28,Kathmandu,New Road Electronics,Mid-Range Phone,3,142747.16,EMP_112,55,Cash
+POS_LOG_2217,2026-04-09,Lalitpur,Jawalakhel Smart Center,Flagship Smartphone,6,152838.15,EMP_112,62,Fonepay
+POS_LOG_2218,2026-02-28,Lalitpur,Patan Electronics Square,Bluetooth Speaker,9,10882.38,EMP_110,76,Fonepay
+POS_LOG_2219,2026-01-11,Kathmandu,New Road Electronics,Ultrabook,9,60158.17,EMP_105,32,Fonepay
+POS_LOG_2220,2026-02-24,Biratnagar,Main Road Digital Hub,Flagship Smartphone,6,8819.09,EMP_106,40,Cash
+POS_LOG_2221,2026-04-18,Biratnagar,Main Road Digital Hub,Home Refrigerator,4,159373.73,EMP_103,43,Card
+POS_LOG_2222,2026-04-08,Bhaktapur,Suryabinayak Mega Tech,OLED Display,8,132893.67,EMP_101,57,Fonepay
+POS_LOG_2223,2026-03-07,Biratnagar,Main Road Digital Hub,Gaming Laptop,2,131902.25,EMP_102,22,Cash
+POS_LOG_2224,2026-01-08,Kathmandu,MahaBouddha Gadget Hub,OLED Display,1,175100.93,EMP_114,79,Fonepay
+POS_LOG_2225,2026-03-22,Lalitpur,Patan Electronics Square,Microwave Oven,9,8856.15,EMP_111,58,Cash
+POS_LOG_2226,2026-03-15,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,9,103213.99,EMP_104,42,Cash
+POS_LOG_2227,2026-02-12,Kathmandu,MahaBouddha Gadget Hub,4K Smart TV,2,99945.52,EMP_105,56,Cash
+POS_LOG_2228,2026-03-07,Lalitpur,Jawalakhel Smart Center,Microwave Oven,1,19301.94,EMP_107,62,Cash
+POS_LOG_2229,2026-04-11,Biratnagar,Main Road Digital Hub,OLED Display,1,29667.93,EMP_111,27,Cash
+POS_LOG_2230,2026-04-10,Biratnagar,Main Road Digital Hub,Mid-Range Phone,9,85901.72,EMP_109,68,Cash
+POS_LOG_2231,2026-01-27,Biratnagar,Main Road Digital Hub,Home Refrigerator,7,15897.79,EMP_102,15,Cash
+POS_LOG_2232,2026-04-03,Kathmandu,MahaBouddha Gadget Hub,Noise Cancelling Headphones,3,142598.68,EMP_107,34,Fonepay
+POS_LOG_2233,2026-02-04,Lalitpur,Jawalakhel Smart Center,Bluetooth Speaker,7,100348.36,EMP_103,31,Fonepay
+POS_LOG_2234,2026-04-26,Pokhara,Lakeside Tech Zone,Home Refrigerator,4,40854.22,EMP_113,67,Cash
+POS_LOG_2235,2026-03-09,Kathmandu,Durbar Marg Apple Store,Home Refrigerator,6,49711.34,EMP_101,15,Cash
+POS_LOG_2236,2026-04-19,Pokhara,Prithvi Chowk Appliances,Bluetooth Speaker,8,-140102.18,EMP_104,24,Card
+POS_LOG_2237,2026-02-10,Pokhara,Lakeside Tech Zone,OLED Display,9,65141.06,EMP_109,19,Cash
+POS_LOG_2238,2026-01-17,Pokhara,Prithvi Chowk Appliances,Mid-Range Phone,4,70088.22,EMP_106,55,Khalti
+POS_LOG_2239,2026-03-10,Pokhara,Lakeside Tech Zone,OLED Display,2,82187.63,EMP_111,70,Fonepay
+POS_LOG_2240,2026-04-09,Pokhara,Prithvi Chowk Appliances,Ultrabook,8,143749.52,EMP_112,40,Card
+POS_LOG_2241,2026-04-19,Bhaktapur,Suryabinayak Mega Tech,Microwave Oven,5,117468.07,EMP_112,61,Card
+POS_LOG_2242,2026-01-26,Bhaktapur,Suryabinayak Mega Tech,Bluetooth Speaker,8,83330.51,EMP_108,19,Fonepay
+POS_LOG_2243,2026-01-04,Pokhara,Prithvi Chowk Appliances,OLED Display,2,155006.37,EMP_107,29,Fonepay
+POS_LOG_2244,2026-04-19,Biratnagar,Main Road Digital Hub,Noise Cancelling Headphones,2,93733.94,EMP_113,22,Cash
+POS_LOG_2245,2026-01-19,Lalitpur,Jawalakhel Smart Center,Bluetooth Speaker,7,161448.2,EMP_107,60,Cash
+POS_LOG_2246,2026-04-01,Bhaktapur,Suryabinayak Mega Tech,Noise Cancelling Headphones,5,112677.15,EMP_104,29,Card
+POS_LOG_2247,2026-01-01,Biratnagar,Main Road Digital Hub,4K Smart TV,9,93411.19,EMP_103,38,Card
+POS_LOG_2248,2026-03-04,Kathmandu,MahaBouddha Gadget Hub,Noise Cancelling Headphones,7,131907.47,EMP_113,50,Fonepay
+POS_LOG_2249,2026-01-24,Kathmandu,Durbar Marg Apple Store,OLED Display,6,119823.45,EMP_108,18,Cash

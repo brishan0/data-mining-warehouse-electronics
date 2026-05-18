@@ -1,0 +1,4127 @@
+[
+    {
+        "transaction_id": "TX_ELEC_1000",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "London",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 852
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1001",
+        "meta_info": {
+            "timestamp": "2026-02-04",
+            "store_city": "Kathmandu",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 1164
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1002",
+        "meta_info": {
+            "timestamp": "2026-01-18",
+            "store_city": "Birmingham",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 938
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1003",
+        "meta_info": {
+            "timestamp": "2026-02-27",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 521
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1004",
+        "meta_info": {
+            "timestamp": "2026-01-07",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 824
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1005",
+        "meta_info": {
+            "timestamp": "2026-02-19",
+            "store_city": "Birmingham",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 1266
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1006",
+        "meta_info": {
+            "timestamp": "2026-01-29",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 901
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1007",
+        "meta_info": {
+            "timestamp": "2026-03-06",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 452
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1008",
+        "meta_info": {
+            "timestamp": "2026-03-12",
+            "store_city": "Birmingham",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 257
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1009",
+        "meta_info": {
+            "timestamp": "2026-01-19",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 941
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1010",
+        "meta_info": {
+            "timestamp": "2026-03-15",
+            "store_city": "Lalitpur",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 1010
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1011",
+        "meta_info": {
+            "timestamp": "2026-03-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1012",
+        "meta_info": {
+            "timestamp": "2026-02-27",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 808
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1013",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1037
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1014",
+        "meta_info": {
+            "timestamp": "2026-03-04",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 1039
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1015",
+        "meta_info": {
+            "timestamp": "2026-02-07",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 589
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1016",
+        "meta_info": {
+            "timestamp": "2026-02-01",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 804
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1017",
+        "meta_info": {
+            "timestamp": "2026-03-21",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 530
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1018",
+        "meta_info": {
+            "timestamp": "2026-02-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1284
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1019",
+        "meta_info": {
+            "timestamp": "2026-02-16",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": "OUT_OF_STOCK"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1020",
+        "meta_info": {
+            "timestamp": "2026-01-31",
+            "store_city": "London",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1163
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1021",
+        "meta_info": {
+            "timestamp": "2026-01-03",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1022",
+        "meta_info": {
+            "timestamp": "2026-01-12",
+            "store_city": "Lalitpur",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 1241
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1023",
+        "meta_info": {
+            "timestamp": "2026-01-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 1348
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1024",
+        "meta_info": {
+            "timestamp": "2026-03-01",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": "OUT_OF_STOCK"
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1025",
+        "meta_info": {
+            "timestamp": "2026-03-05",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 1313
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1026",
+        "meta_info": {
+            "timestamp": "2026-03-14",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 231
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1027",
+        "meta_info": {
+            "timestamp": "2026-01-13",
+            "store_city": "Lalitpur",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1283
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1028",
+        "meta_info": {
+            "timestamp": "2026-03-23",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 1153
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1029",
+        "meta_info": {
+            "timestamp": "2026-01-25",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 290
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1030",
+        "meta_info": {
+            "timestamp": "2026-01-05",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 1193
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1031",
+        "meta_info": {
+            "timestamp": "2026-03-06",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 1339
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1032",
+        "meta_info": {
+            "timestamp": "2026-01-11",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 194
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1033",
+        "meta_info": {
+            "timestamp": "2026-03-27",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1349
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1034",
+        "meta_info": {
+            "timestamp": "2026-02-02",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 589
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1035",
+        "meta_info": {
+            "timestamp": "2026-01-01",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 181
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1036",
+        "meta_info": {
+            "timestamp": "2026-03-22",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 873
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1037",
+        "meta_info": {
+            "timestamp": "2026-01-03",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 587
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1038",
+        "meta_info": {
+            "timestamp": "2026-02-06",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 790
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1039",
+        "meta_info": {
+            "timestamp": "2026-03-26",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 1194
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1040",
+        "meta_info": {
+            "timestamp": "2026-02-20",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 820
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1041",
+        "meta_info": {
+            "timestamp": "2026-02-01",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 528
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1042",
+        "meta_info": {
+            "timestamp": "2026-01-26",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 912
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1043",
+        "meta_info": {
+            "timestamp": "2026-01-03",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 830
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1044",
+        "meta_info": {
+            "timestamp": "2026-01-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 1012
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1045",
+        "meta_info": {
+            "timestamp": "2026-01-17",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 104
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1046",
+        "meta_info": {
+            "timestamp": "2026-03-20",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 790
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1047",
+        "meta_info": {
+            "timestamp": "2026-03-16",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 1221
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1048",
+        "meta_info": {
+            "timestamp": "2026-02-07",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 882
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1049",
+        "meta_info": {
+            "timestamp": "2026-03-20",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 1300
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1050",
+        "meta_info": {
+            "timestamp": "2026-02-21",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1186
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1051",
+        "meta_info": {
+            "timestamp": "2026-01-30",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 853
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1052",
+        "meta_info": {
+            "timestamp": "2026-01-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 134
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1053",
+        "meta_info": {
+            "timestamp": "2026-03-15",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 950
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1054",
+        "meta_info": {
+            "timestamp": "2026-01-06",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 880
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1055",
+        "meta_info": {
+            "timestamp": "2026-02-12",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 891
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1056",
+        "meta_info": {
+            "timestamp": "2026-01-23",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 886
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1057",
+        "meta_info": {
+            "timestamp": "2026-01-16",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1058",
+        "meta_info": {
+            "timestamp": "2026-03-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 1212
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1059",
+        "meta_info": {
+            "timestamp": "2026-02-20",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 451
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1060",
+        "meta_info": {
+            "timestamp": "2026-02-11",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 531
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1061",
+        "meta_info": {
+            "timestamp": "2026-01-01",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 250
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1062",
+        "meta_info": {
+            "timestamp": "2026-02-03",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 542
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1063",
+        "meta_info": {
+            "timestamp": "2026-01-27",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1185
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1064",
+        "meta_info": {
+            "timestamp": "2026-03-27",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 920
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1065",
+        "meta_info": {
+            "timestamp": "2026-03-04",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 485
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1066",
+        "meta_info": {
+            "timestamp": "2026-02-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1319
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1067",
+        "meta_info": {
+            "timestamp": "2026-02-21",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 934
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1068",
+        "meta_info": {
+            "timestamp": "2026-01-14",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 777
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1069",
+        "meta_info": {
+            "timestamp": "2026-03-29",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 443
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1070",
+        "meta_info": {
+            "timestamp": "2026-02-28",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 289
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1071",
+        "meta_info": {
+            "timestamp": "2026-01-23",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 1241
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1072",
+        "meta_info": {
+            "timestamp": "2026-01-18",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 289
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1073",
+        "meta_info": {
+            "timestamp": "2026-01-15",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 220
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1074",
+        "meta_info": {
+            "timestamp": "2026-01-28",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 870
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1075",
+        "meta_info": {
+            "timestamp": "2026-03-27",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": "OUT_OF_STOCK"
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1076",
+        "meta_info": {
+            "timestamp": "2026-01-13",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 886
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1077",
+        "meta_info": {
+            "timestamp": "2026-01-18",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 150
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1078",
+        "meta_info": {
+            "timestamp": "2026-02-03",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 1301
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1079",
+        "meta_info": {
+            "timestamp": "2026-02-11",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 517
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1080",
+        "meta_info": {
+            "timestamp": "2026-03-05",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 279
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1081",
+        "meta_info": {
+            "timestamp": "2026-03-11",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 285
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1082",
+        "meta_info": {
+            "timestamp": "2026-01-22",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 138
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1083",
+        "meta_info": {
+            "timestamp": "2026-01-04",
+            "store_city": "Birmingham",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 862
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1084",
+        "meta_info": {
+            "timestamp": "2026-01-24",
+            "store_city": "Kathmandu",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": "OUT_OF_STOCK"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1085",
+        "meta_info": {
+            "timestamp": "2026-01-31",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 229
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1086",
+        "meta_info": {
+            "timestamp": "2026-03-07",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 1236
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1087",
+        "meta_info": {
+            "timestamp": "2026-01-06",
+            "store_city": "Manchester",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 1278
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1088",
+        "meta_info": {
+            "timestamp": "2026-02-20",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 229
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1089",
+        "meta_info": {
+            "timestamp": "2026-03-16",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 1009
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1090",
+        "meta_info": {
+            "timestamp": "2026-02-13",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 167
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1091",
+        "meta_info": {
+            "timestamp": "2026-03-09",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1033
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1092",
+        "meta_info": {
+            "timestamp": "2026-01-12",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 437
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1093",
+        "meta_info": {
+            "timestamp": "2026-03-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 965
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1094",
+        "meta_info": {
+            "timestamp": "2026-03-18",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 538
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1095",
+        "meta_info": {
+            "timestamp": "2026-02-19",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 543
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1096",
+        "meta_info": {
+            "timestamp": "2026-01-10",
+            "store_city": "London",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 523
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1097",
+        "meta_info": {
+            "timestamp": "2026-03-25",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 842
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1098",
+        "meta_info": {
+            "timestamp": "2026-01-17",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 1336
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1099",
+        "meta_info": {
+            "timestamp": "2026-02-04",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 489
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1100",
+        "meta_info": {
+            "timestamp": "2026-03-03",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 546
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1101",
+        "meta_info": {
+            "timestamp": "2026-03-16",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 948
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1102",
+        "meta_info": {
+            "timestamp": "2026-01-01",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 560
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1103",
+        "meta_info": {
+            "timestamp": "2026-03-13",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 888
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1104",
+        "meta_info": {
+            "timestamp": "2026-03-01",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 1278
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1105",
+        "meta_info": {
+            "timestamp": "2026-01-05",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1334
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1106",
+        "meta_info": {
+            "timestamp": "2026-03-03",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1000
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1107",
+        "meta_info": {
+            "timestamp": "2026-03-30",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 141
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1108",
+        "meta_info": {
+            "timestamp": "2026-02-01",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 893
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1109",
+        "meta_info": {
+            "timestamp": "2026-01-23",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 1209
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1110",
+        "meta_info": {
+            "timestamp": "2026-01-17",
+            "store_city": "Lalitpur",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 1278
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1111",
+        "meta_info": {
+            "timestamp": "2026-03-19",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 1289
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1112",
+        "meta_info": {
+            "timestamp": "2026-02-20",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 1309
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1113",
+        "meta_info": {
+            "timestamp": "2026-02-20",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 858
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1114",
+        "meta_info": {
+            "timestamp": "2026-01-29",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 896
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1115",
+        "meta_info": {
+            "timestamp": "2026-01-27",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 880
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1116",
+        "meta_info": {
+            "timestamp": "2026-01-27",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 803
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1117",
+        "meta_info": {
+            "timestamp": "2026-03-07",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 1301
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1118",
+        "meta_info": {
+            "timestamp": "2026-02-07",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 512
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1119",
+        "meta_info": {
+            "timestamp": "2026-03-29",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 1315
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1120",
+        "meta_info": {
+            "timestamp": "2026-01-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 211
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1121",
+        "meta_info": {
+            "timestamp": "2026-01-02",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 848
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1122",
+        "meta_info": {
+            "timestamp": "2026-02-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 895
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1123",
+        "meta_info": {
+            "timestamp": "2026-03-10",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 1231
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1124",
+        "meta_info": {
+            "timestamp": "2026-02-07",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 262
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1125",
+        "meta_info": {
+            "timestamp": "2026-03-31",
+            "store_city": "London",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 568
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1126",
+        "meta_info": {
+            "timestamp": "2026-03-03",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 817
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1127",
+        "meta_info": {
+            "timestamp": "2026-03-01",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 770
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1128",
+        "meta_info": {
+            "timestamp": "2026-03-13",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 527
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1129",
+        "meta_info": {
+            "timestamp": "2026-01-09",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 1344
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1130",
+        "meta_info": {
+            "timestamp": "2026-02-09",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 882
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1131",
+        "meta_info": {
+            "timestamp": "2026-01-01",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1336
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1132",
+        "meta_info": {
+            "timestamp": "2026-02-05",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 968
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1133",
+        "meta_info": {
+            "timestamp": "2026-03-04",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 557
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1134",
+        "meta_info": {
+            "timestamp": "2026-01-21",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 1258
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1135",
+        "meta_info": {
+            "timestamp": "2026-03-15",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 757
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1136",
+        "meta_info": {
+            "timestamp": "2026-02-10",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 120
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1137",
+        "meta_info": {
+            "timestamp": "2026-03-16",
+            "store_city": "London",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 1177
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1138",
+        "meta_info": {
+            "timestamp": "2026-02-03",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 946
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1139",
+        "meta_info": {
+            "timestamp": "2026-02-20",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 1197
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1140",
+        "meta_info": {
+            "timestamp": "2026-02-21",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 884
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1141",
+        "meta_info": {
+            "timestamp": "2026-01-29",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 766
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1142",
+        "meta_info": {
+            "timestamp": "2026-01-28",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1007
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1143",
+        "meta_info": {
+            "timestamp": "2026-03-22",
+            "store_city": "Lalitpur",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 966
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1144",
+        "meta_info": {
+            "timestamp": "2026-03-27",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": "OUT_OF_STOCK"
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1145",
+        "meta_info": {
+            "timestamp": "2026-03-12",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 795
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1146",
+        "meta_info": {
+            "timestamp": "2026-03-28",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 1248
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1147",
+        "meta_info": {
+            "timestamp": "2026-02-01",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 865
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1148",
+        "meta_info": {
+            "timestamp": "2026-01-30",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 259
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1149",
+        "meta_info": {
+            "timestamp": "2026-01-01",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 166
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1150",
+        "meta_info": {
+            "timestamp": "2026-03-07",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 774
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1151",
+        "meta_info": {
+            "timestamp": "2026-02-07",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1203
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1152",
+        "meta_info": {
+            "timestamp": "2026-02-24",
+            "store_city": "London",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 203
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1153",
+        "meta_info": {
+            "timestamp": "2026-03-24",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 513
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1154",
+        "meta_info": {
+            "timestamp": "2026-02-24",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 185
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1155",
+        "meta_info": {
+            "timestamp": "2026-01-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 526
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1156",
+        "meta_info": {
+            "timestamp": "2026-03-29",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 979
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1157",
+        "meta_info": {
+            "timestamp": "2026-03-13",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 203
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1158",
+        "meta_info": {
+            "timestamp": "2026-03-08",
+            "store_city": "Birmingham",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 892
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1159",
+        "meta_info": {
+            "timestamp": "2026-02-04",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1188
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1160",
+        "meta_info": {
+            "timestamp": "2026-01-16",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1175
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1161",
+        "meta_info": {
+            "timestamp": "2026-03-26",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 1002
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1162",
+        "meta_info": {
+            "timestamp": "2026-01-07",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 809
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1163",
+        "meta_info": {
+            "timestamp": "2026-03-26",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1206
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1164",
+        "meta_info": {
+            "timestamp": "2026-02-05",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 419
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1165",
+        "meta_info": {
+            "timestamp": "2026-01-01",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 243
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1166",
+        "meta_info": {
+            "timestamp": "2026-01-02",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 514
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1167",
+        "meta_info": {
+            "timestamp": "2026-02-06",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 841
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1168",
+        "meta_info": {
+            "timestamp": "2026-02-22",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 431
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1169",
+        "meta_info": {
+            "timestamp": "2026-01-24",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 1235
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1170",
+        "meta_info": {
+            "timestamp": "2026-03-28",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1335
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1171",
+        "meta_info": {
+            "timestamp": "2026-03-22",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 874
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1172",
+        "meta_info": {
+            "timestamp": "2026-01-25",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1173",
+        "meta_info": {
+            "timestamp": "2026-01-04",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 169
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1174",
+        "meta_info": {
+            "timestamp": "2026-03-28",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 287
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1175",
+        "meta_info": {
+            "timestamp": "2026-03-26",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1157
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1176",
+        "meta_info": {
+            "timestamp": "2026-02-03",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 857
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1177",
+        "meta_info": {
+            "timestamp": "2026-03-17",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1345
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1178",
+        "meta_info": {
+            "timestamp": "2026-03-26",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 865
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1179",
+        "meta_info": {
+            "timestamp": "2026-02-09",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 848
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1180",
+        "meta_info": {
+            "timestamp": "2026-02-22",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 151
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1181",
+        "meta_info": {
+            "timestamp": "2026-01-26",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 513
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1182",
+        "meta_info": {
+            "timestamp": "2026-02-15",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1183",
+        "meta_info": {
+            "timestamp": "2026-03-06",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 418
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1184",
+        "meta_info": {
+            "timestamp": "2026-01-29",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 282
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1185",
+        "meta_info": {
+            "timestamp": "2026-02-28",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 1266
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1186",
+        "meta_info": {
+            "timestamp": "2026-02-24",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 226
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1187",
+        "meta_info": {
+            "timestamp": "2026-03-10",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 228
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1188",
+        "meta_info": {
+            "timestamp": "2026-01-20",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 1150
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1189",
+        "meta_info": {
+            "timestamp": "2026-03-03",
+            "store_city": "Birmingham",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 945
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1190",
+        "meta_info": {
+            "timestamp": "2026-03-14",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 1197
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1191",
+        "meta_info": {
+            "timestamp": "2026-03-14",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 216
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1192",
+        "meta_info": {
+            "timestamp": "2026-03-02",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 938
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1193",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1040
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1194",
+        "meta_info": {
+            "timestamp": "2026-02-13",
+            "store_city": "London",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 192
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1195",
+        "meta_info": {
+            "timestamp": "2026-01-12",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 175
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1196",
+        "meta_info": {
+            "timestamp": "2026-02-18",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 928
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1197",
+        "meta_info": {
+            "timestamp": "2026-02-24",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 284
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1198",
+        "meta_info": {
+            "timestamp": "2026-01-08",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 918
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1199",
+        "meta_info": {
+            "timestamp": "2026-03-21",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 493
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1200",
+        "meta_info": {
+            "timestamp": "2026-03-30",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 1346
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1201",
+        "meta_info": {
+            "timestamp": "2026-01-26",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1025
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1202",
+        "meta_info": {
+            "timestamp": "2026-01-17",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 849
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1203",
+        "meta_info": {
+            "timestamp": "2026-01-07",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 200
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1204",
+        "meta_info": {
+            "timestamp": "2026-01-09",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 1159
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1205",
+        "meta_info": {
+            "timestamp": "2026-03-28",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1206",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 546
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1207",
+        "meta_info": {
+            "timestamp": "2026-01-17",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 100
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1208",
+        "meta_info": {
+            "timestamp": "2026-01-03",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 1153
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1209",
+        "meta_info": {
+            "timestamp": "2026-03-28",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 179
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1210",
+        "meta_info": {
+            "timestamp": "2026-01-04",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 227
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1211",
+        "meta_info": {
+            "timestamp": "2026-03-23",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 183
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1212",
+        "meta_info": {
+            "timestamp": "2026-03-07",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1027
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1213",
+        "meta_info": {
+            "timestamp": "2026-01-30",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 782
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1214",
+        "meta_info": {
+            "timestamp": "2026-01-18",
+            "store_city": "Kathmandu",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 1028
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1215",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 761
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1216",
+        "meta_info": {
+            "timestamp": "2026-03-03",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1310
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1217",
+        "meta_info": {
+            "timestamp": "2026-01-10",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 1192
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1218",
+        "meta_info": {
+            "timestamp": "2026-03-25",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 240
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1219",
+        "meta_info": {
+            "timestamp": "2026-01-03",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1220",
+        "meta_info": {
+            "timestamp": "2026-03-09",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 884
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1221",
+        "meta_info": {
+            "timestamp": "2026-02-17",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 489
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1222",
+        "meta_info": {
+            "timestamp": "2026-03-14",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1003
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1223",
+        "meta_info": {
+            "timestamp": "2026-02-06",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 911
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1224",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 234
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1225",
+        "meta_info": {
+            "timestamp": "2026-03-03",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 863
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1226",
+        "meta_info": {
+            "timestamp": "2026-02-21",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1227",
+        "meta_info": {
+            "timestamp": "2026-02-23",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 913
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1228",
+        "meta_info": {
+            "timestamp": "2026-03-15",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 1001
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1229",
+        "meta_info": {
+            "timestamp": "2026-02-10",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 1026
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1230",
+        "meta_info": {
+            "timestamp": "2026-01-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 885
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1231",
+        "meta_info": {
+            "timestamp": "2026-02-18",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 195
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1232",
+        "meta_info": {
+            "timestamp": "2026-03-02",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 1039
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1233",
+        "meta_info": {
+            "timestamp": "2026-03-23",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 111
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1234",
+        "meta_info": {
+            "timestamp": "2026-01-13",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 862
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1235",
+        "meta_info": {
+            "timestamp": "2026-03-14",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 198
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1236",
+        "meta_info": {
+            "timestamp": "2026-01-11",
+            "store_city": "Lalitpur",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 416
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1237",
+        "meta_info": {
+            "timestamp": "2026-01-29",
+            "store_city": "London",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 1233
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1238",
+        "meta_info": {
+            "timestamp": "2026-03-17",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Dell",
+            "quantity": 3,
+            "unit_price": 185
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1239",
+        "meta_info": {
+            "timestamp": "2026-01-05",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 418
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1240",
+        "meta_info": {
+            "timestamp": "2026-02-07",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 989
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1241",
+        "meta_info": {
+            "timestamp": "2026-01-18",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 996
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1242",
+        "meta_info": {
+            "timestamp": "2026-03-18",
+            "store_city": "Lalitpur",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": 1348
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1243",
+        "meta_info": {
+            "timestamp": "2026-02-27",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 977
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1244",
+        "meta_info": {
+            "timestamp": "2026-03-18",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 960
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1245",
+        "meta_info": {
+            "timestamp": "2026-03-21",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 468
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1246",
+        "meta_info": {
+            "timestamp": "2026-02-28",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 1174
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1247",
+        "meta_info": {
+            "timestamp": "2026-02-14",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 452
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1248",
+        "meta_info": {
+            "timestamp": "2026-01-27",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Samsung",
+            "quantity": 3,
+            "unit_price": 156
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1249",
+        "meta_info": {
+            "timestamp": "2026-02-14",
+            "store_city": "Lalitpur",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 930
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1000",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "London",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 852
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1001",
+        "meta_info": {
+            "timestamp": "2026-02-04",
+            "store_city": "Kathmandu",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 1164
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1002",
+        "meta_info": {
+            "timestamp": "2026-01-18",
+            "store_city": "Birmingham",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 938
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1003",
+        "meta_info": {
+            "timestamp": "2026-02-27",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 521
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1004",
+        "meta_info": {
+            "timestamp": "2026-01-07",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 2,
+            "unit_price": 824
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1005",
+        "meta_info": {
+            "timestamp": "2026-02-19",
+            "store_city": "Birmingham",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "LG",
+            "quantity": 2,
+            "unit_price": 1266
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1006",
+        "meta_info": {
+            "timestamp": "2026-01-29",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 901
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1007",
+        "meta_info": {
+            "timestamp": "2026-03-06",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Sony",
+            "quantity": 1,
+            "unit_price": 452
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1008",
+        "meta_info": {
+            "timestamp": "2026-03-12",
+            "store_city": "Birmingham",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Audio",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 257
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1009",
+        "meta_info": {
+            "timestamp": "2026-01-19",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 941
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1010",
+        "meta_info": {
+            "timestamp": "2026-03-15",
+            "store_city": "Lalitpur",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Sony",
+            "quantity": 3,
+            "unit_price": 1010
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1011",
+        "meta_info": {
+            "timestamp": "2026-03-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1012",
+        "meta_info": {
+            "timestamp": "2026-02-27",
+            "store_city": "Manchester",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 808
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1013",
+        "meta_info": {
+            "timestamp": "2026-02-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": 1037
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1014",
+        "meta_info": {
+            "timestamp": "2026-03-04",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Dell",
+            "quantity": 1,
+            "unit_price": 1039
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1015",
+        "meta_info": {
+            "timestamp": "2026-02-07",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 589
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1016",
+        "meta_info": {
+            "timestamp": "2026-02-01",
+            "store_city": "Birmingham",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "TV",
+            "brand": "Apple",
+            "quantity": 3,
+            "unit_price": 804
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1017",
+        "meta_info": {
+            "timestamp": "2026-03-21",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 3,
+            "unit_price": 530
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1018",
+        "meta_info": {
+            "timestamp": "2026-02-05",
+            "store_city": "London",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 1,
+            "unit_price": 1284
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1019",
+        "meta_info": {
+            "timestamp": "2026-02-16",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": "OUT_OF_STOCK"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1020",
+        "meta_info": {
+            "timestamp": "2026-01-31",
+            "store_city": "London",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Dell",
+            "quantity": 2,
+            "unit_price": 1163
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1021",
+        "meta_info": {
+            "timestamp": "2026-01-03",
+            "store_city": "Manchester",
+            "payment_status": "Pending"
+        },
+        "device_details": {
+            "category": "Smartphone",
+            "brand": "Apple",
+            "quantity": 1,
+            "unit_price": "RETURNED_ITEM"
+        },
+        "customer_segment": "Guest"
+    },
+    {
+        "transaction_id": "TX_ELEC_1022",
+        "meta_info": {
+            "timestamp": "2026-01-12",
+            "store_city": "Lalitpur",
+            "payment_status": "Failed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Apple",
+            "quantity": 2,
+            "unit_price": 1241
+        },
+        "customer_segment": "VIP"
+    },
+    {
+        "transaction_id": "TX_ELEC_1023",
+        "meta_info": {
+            "timestamp": "2026-01-08",
+            "store_city": "Lalitpur",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Laptop",
+            "brand": "Samsung",
+            "quantity": 2,
+            "unit_price": 1348
+        },
+        "customer_segment": "Regular"
+    },
+    {
+        "transaction_id": "TX_ELEC_1024",
+        "meta_info": {
+            "timestamp": "2026-03-01",
+            "store_city": "Kathmandu",
+            "payment_status": "Completed"
+        },
+        "device_details": {
+            "category": "Appliances",
+            "brand": "LG",
+            "quantity": 1,
+            "unit_price": "OUT_OF_STOCK"
+        },
+        "customer_segment": "VIP"
+    }
+]
